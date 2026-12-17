@@ -1,0 +1,45 @@
+---
+// The privacy policy for Job Agent, for its Google OAuth consent screen. It is linked only from the
+// small "Privacy" beside the year in the footer (Google asks for a link from the home page), and it is
+// left out of the sitemap in astro.config.mjs.
+import Base from '../layouts/Base.astro';
+import SiteNav from '../components/SiteNav.astro';
+import Footer from '../components/Footer.astro';
+---
+<Base title="Job Agent – Privacy Policy" description="How Job Agent, Malik Akintola’s personal job application tool, uses Gmail and Google Drive.">
+  <SiteNav />
+  <main id="main" class="grid policy">
+    <article class="policy__body">
+      <h1 class="head">Job Agent – Privacy Policy</h1>
+      <p class="lead">Job Agent is a personal tool used only by Malik Akintola to manage his own job applications. It is not offered to anyone else.</p>
+
+      <h2>What it accesses</h2>
+      <ul>
+        <li><span class="strong">Gmail (send only):</span> sends job applications and summary emails from the owner's own job-search account. It cannot read the inbox.</li>
+        <li><span class="strong">Google Drive (only files it created):</span> creates and updates one spreadsheet that tracks the owner's applications. It cannot see any other file.</li>
+      </ul>
+
+      <h2>What it does with data</h2>
+      <p>Data stays on the owner's private server and in the owner's own Google account. It is not sold, shared, or used for advertising. Job advertisements it reads come from public job feeds.</p>
+
+      <h2>Removing access</h2>
+      <p>Access can be revoked at any time at <a class="link" href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+
+      <p class="policy__contact">Contact: <a class="link" href="mailto:malikakintola223@gmail.com">malikakintola223@gmail.com</a></p>
+    </article>
+  </main>
+  <Footer />
+</Base>
+
+<style>
+  .policy { padding-block: clamp(3rem, 7vh, 5rem) var(--space); }
+  .policy__body { grid-column: 1 / span 8; max-width: 45rem; display: grid; gap: 1rem; align-content: start; }
+  .policy__body h1 { margin-bottom: 0.5rem; }
+  .policy__body h2 { font-size: var(--step-lead); font-weight: 500; margin-top: 1.5rem; }
+  .policy__body ul { display: grid; gap: 0.75rem; list-style: none; padding: 0; }
+  .policy__body li::before { content: ''; display: inline-block; width: 0.5rem; height: 0.5rem; margin-right: 0.75rem; background: var(--accent); vertical-align: 0.15em; }
+  .policy__contact { margin-top: 1.5rem; }
+  @media (max-width: 60em) {
+    .policy__body { grid-column: 1 / -1; }
+  }
+</style>

@@ -8,7 +8,8 @@ export default defineConfig({
   site: SITE,
   output: 'static',
   trailingSlash: 'ignore',
-  integrations: [sitemap({ filter: (page) => !page.endsWith('/404/') })],
+  // The 404 page and the Job Agent privacy policy are left out of the sitemap.
+  integrations: [sitemap({ filter: (page) => !page.endsWith('/404/') && !page.endsWith('/privacy/') })],
   markdown: { syntaxHighlight: false },
   devToolbar: { enabled: false },
 });

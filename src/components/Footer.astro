@@ -17,7 +17,7 @@ const year = new Date().getFullYear();
     <a class="link" href={me.linkedin} rel="noopener" target="_blank">LinkedIn</a>
     <a class="link" href={me.github} rel="noopener" target="_blank">GitHub</a>
   </nav>
-  <p class="footer__year muted nums">© {year}</p>
+  <p class="footer__year muted nums">© {year} · <a class="footer__privacy" href="/privacy/">Privacy</a></p>
   {credit && <p class="footer__credit muted">{credit}</p>}
 </footer>
 
@@ -32,6 +32,11 @@ const year = new Date().getFullYear();
   }
   .footer__links { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; }
   .footer__year { text-align: right; }
+  /* the privacy policy's only link on the site: as quiet as the year beside it */
+  .footer__privacy { color: inherit; text-decoration: none; }
+  @media (hover: hover) and (pointer: fine) {
+    .footer__privacy:hover { text-decoration: underline; }
+  }
   .footer__credit { grid-column: 1 / -1; font-size: 0.8125rem; max-width: none; }
   @media (max-width: 48em) {
     .footer { grid-template-columns: 1fr; gap: 0.5rem; padding-top: 3rem; padding-bottom: 1.5rem; }
