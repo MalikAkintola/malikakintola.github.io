@@ -1,7 +1,9 @@
 # The training packages on /trainings/. Change the text after a colon and keep the indentation.
-# Prices are plain numbers, without commas or currency signs: ngn is the naira price, usd the dollar
-# price, and visitors choose which to see. The page works out the rest (a 2-hour session,
-# half a month, the saving against the hourly rate).
+# Prices are NOT shown on the site: visitors email for them. They are kept here as the record, as
+# plain numbers without commas or currency signs: ngn is the naira price, usd the dollar price, per
+# says whether that is an hour or a month. To put them back on the page, restore the price parts of
+# src/pages/trainings.astro from commit a71c10e (git show a71c10e:src/pages/trainings.astro), which
+# showed them in naira or dollars with a switch, plus a 2-hour session and half a month.
 
 - id: complete
   name: Complete Data Analysis Package
